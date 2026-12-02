@@ -1,4 +1,4 @@
 # baseurltesting
 testingbaseurls
 
-what happens when typing forawt.onrender.com  
+what happens when typing https://forawt.onrender.com  
